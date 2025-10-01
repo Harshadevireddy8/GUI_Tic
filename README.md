@@ -7,6 +7,6 @@ TicTacToe is Made with JavaFx
 
 
 # TO Run this Code 
-Simply Clone the Repository.
-Compile the Code.
-Then Just run the game.
+Simply Clone the Repository. </br>
+Compile the Code. </br>
+Then Just run the game. </br>
