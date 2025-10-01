@@ -1,2 +1,12 @@
 # GUI_Tic
-TicTacToe Made with JavaFx
+
+
+A simple **Tic Tac Toe** game built using **JavaFX** and **AWT**.  
+This project demonstrates basic **GUI programming** in Java and simple game logic implementation.
+TicTacToe is Made with JavaFx
+
+
+# TO Run this Code 
+Simply Clone the Repository.
+Compile the Code.
+Then Just run the game.
